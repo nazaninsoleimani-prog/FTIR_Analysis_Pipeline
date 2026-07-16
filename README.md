@@ -3,7 +3,7 @@
 
 A simple and clean **Python + Jupyter** pipeline for analyzing **FTIR spectroscopy** data. 📈✨
 
-##  Features
+## ✨ Features
 -  Reads FTIR spectral data from CSV files
 -  Plots the full spectrum (wavenumber vs absorbance)
 -  Smooths noise for clearer analysis
